@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="65" height="36"
+        viewBox="0 0 65 36">
+
+        <rect x="1" y="1"
+              width="63"
+              height="34"
+              rx="6"
+              fill="#1C1008"
+              stroke="#77431F"
+              stroke-width="1.5"/>
+
+        <circle cx="12" cy="18" r="2.5"
+                fill="#FF8C32"/>
+
+        <text x="37.5" y="18"
+              text-anchor="middle"
+              dominant-baseline="central"
+              font-family="Arial, sans-serif"
+              font-size="13"
+              font-weight="600"
+              fill="#FFBF8C">Git</text>
+
+    </svg>

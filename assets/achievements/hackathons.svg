@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="1000" height="160"
+        viewBox="0 0 1000 160">
+
+        <rect x="2" y="2" width="996" height="156"
+            rx="14" fill="#100B07"
+            stroke="#77431F" stroke-width="1.5"/>
+
+        <g font-family="Arial, sans-serif">
+
+            <text x="40" y="40"
+                font-size="22" font-weight="bold"
+                fill="#FFB364">INNOVATION &amp; HACKATHONS</text>
+
+            
+        <text x="40" y="78"
+            font-size="17" fill="#C5A68D">
+            Samsung ennovateX Hackathon
+        </text>
+        
+        <text x="40" y="106"
+            font-size="17" fill="#C5A68D">
+            ISRO Hackathon - Participation
+        </text>
+        
+
+        </g>
+
+        <line x1="40" y1="140" x2="960" y2="140"
+            stroke="#77431F"/>
+
+    </svg>
