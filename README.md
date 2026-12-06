@@ -7,12 +7,13 @@
 
   <br/>
 
-  <h3>━━━━━━━━ ◉ THE ORIGIN ◉ ━━━━━━━━</h3>
+  <img src="./assets/typography/01-the-origin.svg" width="100%" alt="━━━━━━━━ ◉ THE ORIGIN ◉ ━━━━━━━━"/>
+<br/>
 
-  <p>
-    Curiosity is my gravity. Code is my universe.<br/>
-    Exploring the infinite possibilities of artificial intelligence.
-  </p>
+
+  <img src="./assets/typography/02-curiosity-is-my-gravity-code-is-my-universe-exploring-the-in.svg" width="100%" alt="Curiosity is my gravity. Code is my universe. Exploring the infinite possibilities of artificial intelligence."/>
+<br/>
+
 
   <br/>
 
@@ -26,7 +27,9 @@
 
 <div align="center">
 
-  <h3>01 / TECHNOLOGY ORBIT</h3>
+  <img src="./assets/typography/03-01-technology-orbit.svg" width="100%" alt="01 / TECHNOLOGY ORBIT"/>
+<br/>
+
 
   <img src="./assets/technology-orbit.gif"
        width="100%"
@@ -41,10 +44,16 @@
 
 <div align="center">
 
-<h2>TECHNOLOGY ARSENAL</h2>
-<p>The tools powering my digital universe</p>
+<img src="./assets/typography/04-technology-arsenal.svg" width="100%" alt="TECHNOLOGY ARSENAL"/>
+<br/>
 
-<h4>PROGRAMMING &amp; SCRIPTING</h4>
+<img src="./assets/typography/05-the-tools-powering-my-digital-universe.svg" width="100%" alt="The tools powering my digital universe"/>
+<br/>
+
+
+<img src="./assets/typography/06-programming-scripting.svg" width="100%" alt="PROGRAMMING &amp; SCRIPTING"/>
+<br/>
+
 
 <img src="./assets/skills/programming-1.svg" alt="Java"/>
 <img src="./assets/skills/programming-2.svg" alt="Python"/>
@@ -53,7 +62,9 @@
 <img src="./assets/skills/programming-5.svg" alt="SQL"/>
 <br/>
 
-<h4>FULL STACK DEVELOPMENT</h4>
+<img src="./assets/typography/07-full-stack-development.svg" width="100%" alt="FULL STACK DEVELOPMENT"/>
+<br/>
+
 
 <img src="./assets/skills/fullstack-1.svg" alt="React.js"/>
 <img src="./assets/skills/fullstack-2.svg" alt="Node.js"/>
@@ -66,7 +77,9 @@
 <img src="./assets/skills/fullstack-9.svg" alt="REST APIs"/>
 <br/>
 
-<h4>DATABASE SYSTEMS</h4>
+<img src="./assets/typography/08-database-systems.svg" width="100%" alt="DATABASE SYSTEMS"/>
+<br/>
+
 
 <img src="./assets/skills/databases-1.svg" alt="MySQL"/>
 <img src="./assets/skills/databases-2.svg" alt="PostgreSQL"/>
@@ -75,7 +88,9 @@
 <img src="./assets/skills/databases-5.svg" alt="Data Warehousing"/>
 <br/>
 
-<h4>DATA &amp; ARTIFICIAL INTELLIGENCE</h4>
+<img src="./assets/typography/09-data-artificial-intelligence.svg" width="100%" alt="DATA &amp; ARTIFICIAL INTELLIGENCE"/>
+<br/>
+
 
 <img src="./assets/skills/data-ai-1.svg" alt="NumPy"/>
 <img src="./assets/skills/data-ai-2.svg" alt="Pandas"/>
@@ -89,7 +104,9 @@
 <img src="./assets/skills/data-ai-10.svg" alt="Data Cleaning"/>
 <br/>
 
-<h4>CORE COMPUTER SCIENCE</h4>
+<img src="./assets/typography/10-core-computer-science.svg" width="100%" alt="CORE COMPUTER SCIENCE"/>
+<br/>
+
 
 <img src="./assets/skills/fundamentals-1.svg" alt="DSA"/>
 <img src="./assets/skills/fundamentals-2.svg" alt="OOPs"/>
@@ -99,7 +116,9 @@
 <img src="./assets/skills/fundamentals-6.svg" alt="Problem Solving"/>
 <br/>
 
-<h4>DEVELOPER TOOLS &amp; PRACTICES</h4>
+<img src="./assets/typography/11-developer-tools-practices.svg" width="100%" alt="DEVELOPER TOOLS &amp; PRACTICES"/>
+<br/>
+
 
 <img src="./assets/skills/developer-tools-1.svg" alt="Git"/>
 <img src="./assets/skills/developer-tools-2.svg" alt="GitHub"/>
@@ -110,7 +129,9 @@
 <img src="./assets/skills/developer-tools-7.svg" alt="Workflow &amp; Pipeline Design"/>
 <br/>
 
-<h4>CURRENTLY EXPLORING</h4>
+<img src="./assets/typography/12-currently-exploring.svg" width="100%" alt="CURRENTLY EXPLORING"/>
+<br/>
+
 
 <img src="./assets/skills/learning-1.svg" alt="AWS S3"/>
 <img src="./assets/skills/learning-2.svg" alt="DynamoDB"/>
@@ -120,15 +141,21 @@
 <img src="./assets/skills/learning-6.svg" alt="Concurrency"/>
 <br/>
 
-<p>✦ CONSTANTLY LEARNING · CONTINUOUSLY EVOLVING ✦</p>
+<img src="./assets/typography/13-constantly-learning-continuously-evolving.svg" width="100%" alt="✦ CONSTANTLY LEARNING · CONTINUOUSLY EVOLVING ✦"/>
+<br/>
+
 </div>
 
 <img src="./assets/cosmic-divider.svg" width="100%" alt="Cosmic divider"/>
 
 <div align="center">
 
-<h2>02 / ACTIVE MISSIONS</h2>
-<p>Turning ideas into reality, one mission at a time.</p>
+<img src="./assets/typography/14-02-active-missions.svg" width="100%" alt="02 / ACTIVE MISSIONS"/>
+<br/>
+
+<img src="./assets/typography/15-turning-ideas-into-reality-one-mission-at-a-time.svg" width="100%" alt="Turning ideas into reality, one mission at a time."/>
+<br/>
+
 
 <img src="./assets/project-cards/flyease.svg" width="100%" alt="FLYEASE"/>
 <br/>
@@ -142,15 +169,21 @@
 <img src="./assets/project-cards/food-analytics.svg" width="100%" alt="FOOD DELIVERY ANALYTICS"/>
 <br/>
 
-<p>✦ BUILD · INNOVATE · EXPLORE ✦</p>
+<img src="./assets/typography/16-build-innovate-explore.svg" width="100%" alt="✦ BUILD · INNOVATE · EXPLORE ✦"/>
+<br/>
+
 </div>
 
 <img src="./assets/cosmic-divider.svg" width="100%" alt="Cosmic divider"/>
 
 <div align="center">
 
-<h2>03 / HALL OF ACHIEVEMENTS</h2>
-<p>Milestones across my digital universe</p>
+<img src="./assets/typography/17-03-hall-of-achievements.svg" width="100%" alt="03 / HALL OF ACHIEVEMENTS"/>
+<br/>
+
+<img src="./assets/typography/18-milestones-across-my-digital-universe.svg" width="100%" alt="Milestones across my digital universe"/>
+<br/>
+
 
 <img src="./assets/achievements/cgpa.svg" width="48%" alt="9.80 / 10 - ACADEMIC EXCELLENCE"/>
 <img src="./assets/achievements/dsa.svg" width="48%" alt="100+ - DSA PROBLEMS SOLVED"/>
@@ -163,7 +196,9 @@
 <img src="./assets/achievements/hackathons.svg" width="100%" alt="INNOVATION &amp; HACKATHONS"/>
 <br/>
 
-<p>✦ BEYOND LIMITS · BEYOND EXPECTATIONS ✦</p>
+<img src="./assets/typography/19-beyond-limits-beyond-expectations.svg" width="100%" alt="✦ BEYOND LIMITS · BEYOND EXPECTATIONS ✦"/>
+<br/>
+
 </div>
 
 <img src="./assets/cosmic-divider.svg" width="100%" alt="Cosmic divider"/>
@@ -171,15 +206,21 @@
 
 <div align="center">
 
-<h2>04 / PROFESSIONAL JOURNEY</h2>
+<img src="./assets/typography/20-04-professional-journey.svg" width="100%" alt="04 / PROFESSIONAL JOURNEY"/>
+<br/>
 
-<p>Every milestone brings me closer to the unknown.</p>
+
+<img src="./assets/typography/21-every-milestone-brings-me-closer-to-the-unknown.svg" width="100%" alt="Every milestone brings me closer to the unknown."/>
+<br/>
+
 
 <img src="./assets/journey/professional-journey.svg"
      width="100%"
      alt="Professional Journey - BlueStock internship and SRM education"/>
 
-<p>✦ THE JOURNEY CONTINUES ✦</p>
+<img src="./assets/typography/22-the-journey-continues.svg" width="100%" alt="✦ THE JOURNEY CONTINUES ✦"/>
+<br/>
+
 
 </div>
 
@@ -192,8 +233,12 @@
 
 
 <div align="center">
-<h2>05 / COSMIC TELEMETRY</h2>
-<p>Signals from my coding universe</p>
+<img src="./assets/typography/23-05-cosmic-telemetry.svg" width="100%" alt="05 / COSMIC TELEMETRY"/>
+<br/>
+
+<img src="./assets/typography/24-signals-from-my-coding-universe.svg" width="100%" alt="Signals from my coding universe"/>
+<br/>
+
 <img src="https://raw.githubusercontent.com/jyotirgamay21/jyotirgamay21/telemetry/github-stats.svg" width="95%" alt="GitHub Statistics"/>
 <br/><br/>
 <img src="https://streak-stats.demolab.com?user=jyotirgamay21&amp;background=030303&amp;border=77431F&amp;ring=FF8C32&amp;fire=FFB364&amp;currStreakNum=FFB364&amp;sideNums=FFB364&amp;currStreakLabel=FF8C32&amp;sideLabels=C5A68D&amp;dates=A88B77" width="95%" alt="Contribution Streak"/>
@@ -201,27 +246,41 @@
 <img src="https://raw.githubusercontent.com/jyotirgamay21/jyotirgamay21/telemetry/languages.svg" width="95%" alt="Most Used Languages"/>
 <br/><br/>
 <img src="https://raw.githubusercontent.com/jyotirgamay21/jyotirgamay21/telemetry/activity.svg" width="100%" alt="Contribution Activity"/>
-<p>✦ EVERY COMMIT LEAVES A COSMIC TRACE ✦</p>
+<img src="./assets/typography/25-every-commit-leaves-a-cosmic-trace.svg" width="100%" alt="✦ EVERY COMMIT LEAVES A COSMIC TRACE ✦"/>
+<br/>
+
 </div>
 
 <img src="./assets/cosmic-divider.svg" width="100%" alt="Cosmic divider"/>
 
 
 <div align="center">
-<h2>06 / CONTRIBUTION UNIVERSE</h2>
-<p>Every contribution fuels the universe.</p>
+<img src="./assets/typography/26-06-contribution-universe.svg" width="100%" alt="06 / CONTRIBUTION UNIVERSE"/>
+<br/>
+
+<img src="./assets/typography/27-every-contribution-fuels-the-universe.svg" width="100%" alt="Every contribution fuels the universe."/>
+<br/>
+
 <img src="https://raw.githubusercontent.com/jyotirgamay21/jyotirgamay21/output/cosmic-snake.svg" width="100%" alt="Cosmic Contribution Snake"/>
-<p>✦ EVERY CONTRIBUTION MATTERS ✦</p>
+<img src="./assets/typography/28-every-contribution-matters.svg" width="100%" alt="✦ EVERY CONTRIBUTION MATTERS ✦"/>
+<br/>
+
 </div>
 
 <img src="./assets/cosmic-divider.svg" width="100%" alt="Cosmic divider"/>
 
 
 <div align="center">
-<h2>07 / CONTRIBUTION GALAXY</h2>
-<p>A three-dimensional universe built from code.</p>
+<img src="./assets/typography/29-07-contribution-galaxy.svg" width="100%" alt="07 / CONTRIBUTION GALAXY"/>
+<br/>
+
+<img src="./assets/typography/30-a-three-dimensional-universe-built-from-code.svg" width="100%" alt="A three-dimensional universe built from code."/>
+<br/>
+
 <img src="https://raw.githubusercontent.com/jyotirgamay21/jyotirgamay21/galaxy/contribution-galaxy.svg" width="100%" alt="3D Contribution Galaxy"/>
-<p>✦ BUILDING MY UNIVERSE, ONE COMMIT AT A TIME ✦</p>
+<img src="./assets/typography/31-building-my-universe-one-commit-at-a-time.svg" width="100%" alt="✦ BUILDING MY UNIVERSE, ONE COMMIT AT A TIME ✦"/>
+<br/>
+
 </div>
 
 <img src="./assets/cosmic-divider.svg" width="100%" alt="Cosmic divider"/>
@@ -229,6 +288,10 @@
 
 <div align="center">
 <img src="./assets/cosmic-footer.gif" width="100%" alt="Beyond the Event Horizon - Animated Cosmic Footer"/>
-<p>Made with curiosity, code and cosmic ambition.</p>
-<p>© Jyotirgamay Maurya</p>
+<img src="./assets/typography/32-made-with-curiosity-code-and-cosmic-ambition.svg" width="100%" alt="Made with curiosity, code and cosmic ambition."/>
+<br/>
+
+<img src="./assets/typography/33-jyotirgamay-maurya.svg" width="100%" alt="© Jyotirgamay Maurya"/>
+<br/>
+
 </div>

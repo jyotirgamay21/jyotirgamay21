@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="1000"
+        height="76"
+        viewBox="0 0 1000 76">
+
+        <defs>
+            <filter id="glow"
+                x="-50%" y="-100%"
+                width="200%" height="300%">
+
+                <feGaussianBlur
+                    in="SourceAlpha"
+                    stdDeviation="5"
+                    result="blur"/>
+
+                <feFlood
+                    flood-color="#FF8C32"
+                    flood-opacity="0.85"
+                    result="glowColor"/>
+
+                <feComposite
+                    in="glowColor"
+                    in2="blur"
+                    operator="in"
+                    result="coloredGlow"/>
+
+                <feMerge>
+                    <feMergeNode in="coloredGlow"/>
+                    <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+
+            </filter>
+        </defs>
+
+        <g>
+            <animate
+                attributeName="opacity"
+                values="0.82;1;0.82"
+                dur="3.5s"
+                repeatCount="indefinite"/>
+
+            
+        <text
+            x="500"
+            y="38.0"
+            text-anchor="middle"
+            dominant-baseline="central"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="32"
+            font-weight="700"
+            letter-spacing="2.5"
+            fill="#FFD18B"
+            filter="url(#glow)"
+        >06 / CONTRIBUTION UNIVERSE</text>
+        
+        </g>
+
+    </svg>
+    

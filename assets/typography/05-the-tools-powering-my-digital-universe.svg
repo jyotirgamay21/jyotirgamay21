@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+        width="1000"
+        height="48"
+        viewBox="0 0 1000 48">
+
+        <defs>
+            <filter id="glow"
+                x="-50%" y="-100%"
+                width="200%" height="300%">
+
+                <feGaussianBlur
+                    in="SourceAlpha"
+                    stdDeviation="2"
+                    result="blur"/>
+
+                <feFlood
+                    flood-color="#FF8C32"
+                    flood-opacity="0.85"
+                    result="glowColor"/>
+
+                <feComposite
+                    in="glowColor"
+                    in2="blur"
+                    operator="in"
+                    result="coloredGlow"/>
+
+                <feMerge>
+                    <feMergeNode in="coloredGlow"/>
+                    <feMergeNode in="SourceGraphic"/>
+                </feMerge>
+
+            </filter>
+        </defs>
+
+        <g>
+            <animate
+                attributeName="opacity"
+                values="0.82;1;0.82"
+                dur="3.5s"
+                repeatCount="indefinite"/>
+
+            
+        <text
+            x="500"
+            y="24.0"
+            text-anchor="middle"
+            dominant-baseline="central"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="23"
+            font-weight="400"
+            letter-spacing="0.3"
+            fill="#E9B778"
+            filter="url(#glow)"
+        >The tools powering my digital universe</text>
+        
+        </g>
+
+    </svg>
+    
