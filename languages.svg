@@ -1,0 +1,104 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="352"
+     viewBox="0 0 1000 352">
+<rect width="1000" height="352"
+      rx="16" fill="#030303"/>
+<g font-family="Arial, sans-serif">
+
+<text x="500" y="38" font-size="24"
+      fill="#FFB364" font-weight="bold"
+      text-anchor="middle">
+LANGUAGE DISTRIBUTION
+</text>
+
+<text x="35" y="91" font-size="18"
+      fill="#C5A68D" font-weight="normal"
+      text-anchor="start">
+JavaScript
+</text>
+
+<rect x="210" y="75"
+      width="650" height="20" rx="10"
+      fill="#301B0E"/>
+
+<rect x="210" y="75"
+      width="535.9346609491969"
+      height="20" rx="10"
+      fill="#FF8C32"/>
+
+<text x="955" y="91" font-size="18"
+      fill="#FFB364" font-weight="bold"
+      text-anchor="end">
+82.5%
+</text>
+
+<text x="35" y="149" font-size="18"
+      fill="#C5A68D" font-weight="normal"
+      text-anchor="start">
+Python
+</text>
+
+<rect x="210" y="133"
+      width="650" height="20" rx="10"
+      fill="#301B0E"/>
+
+<rect x="210" y="133"
+      width="73.10669380042154"
+      height="20" rx="10"
+      fill="#FF8C32"/>
+
+<text x="955" y="149" font-size="18"
+      fill="#FFB364" font-weight="bold"
+      text-anchor="end">
+11.2%
+</text>
+
+<text x="35" y="207" font-size="18"
+      fill="#C5A68D" font-weight="normal"
+      text-anchor="start">
+CSS
+</text>
+
+<rect x="210" y="191"
+      width="650" height="20" rx="10"
+      fill="#301B0E"/>
+
+<rect x="210" y="191"
+      width="33.163747365360855"
+      height="20" rx="10"
+      fill="#FF8C32"/>
+
+<text x="955" y="207" font-size="18"
+      fill="#FFB364" font-weight="bold"
+      text-anchor="end">
+5.1%
+</text>
+
+<text x="35" y="265" font-size="18"
+      fill="#C5A68D" font-weight="normal"
+      text-anchor="start">
+HTML
+</text>
+
+<rect x="210" y="249"
+      width="650" height="20" rx="10"
+      fill="#301B0E"/>
+
+<rect x="210" y="249"
+      width="7.794897885020713"
+      height="20" rx="10"
+      fill="#FF8C32"/>
+
+<text x="955" y="265" font-size="18"
+      fill="#FFB364" font-weight="bold"
+      text-anchor="end">
+1.2%
+</text>
+
+<text x="500" y="332" font-size="12"
+      fill="#FF8C32" font-weight="normal"
+      text-anchor="middle">
+PUBLIC REPOSITORIES / LANGUAGE BYTES
+</text>
+</g></svg>
